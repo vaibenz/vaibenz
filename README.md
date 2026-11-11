@@ -14,7 +14,7 @@
 
 ### A bit about me
 
-I'm doing a B.Eng in Computer Engineering with a Minor in Business at NTU, graduating in 2029. Before that I was a full stack developer intern at Tata Consultancy Services in Chennai, working on Java, Spring Boot and React for the Singapore Airlines Offshore Delivery Centre.
+I'm doing a B.Eng in Computer Engineering with a Minor in Business at NTU, graduating in 2028. Before that I was a full stack developer intern at Tata Consultancy Services in Chennai, working on Java, Spring Boot and React for the Singapore Airlines Offshore Delivery Centre.
 
 Most of what's on this page started as a question I couldn't stop thinking about: how does a database stay correct when machines crash, how does an exchange decide who trades first, how does a risk desk explain yesterday's P&L. Building it myself is how I find out.
 
