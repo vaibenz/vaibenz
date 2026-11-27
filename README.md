@@ -59,4 +59,4 @@ I'm an NTU-Google Career Certificate Scholar and an AWS AI & ML Scholar, and I'm
   <img src="https://img.shields.io/badge/GitHub%20Actions-0B0D24?style=for-the-badge&logo=githubactions&logoColor=2088FF" />
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:04050D,50:7C3AED,100:5EE7FF&height=110&section=footer" width="100%" /></p>
+<p align="center"><img src="assets/footer.svg" alt="" width="100%" /></p>
