@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://vaibenz.github.io"><img src="https://img.shields.io/badge/Portfolio-vaibenz.github.io-0C8A68?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/vaibhav-peddakadapa-064666216/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/vaibhav-peddakadapa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:vaibhavpk718@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
