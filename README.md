@@ -14,9 +14,9 @@
 
 ### A bit about me
 
-I'm doing a B.Eng in Computer Engineering with a Minor in Business at NTU, graduating in 2028. Before that I was a full stack developer intern at Tata Consultancy Services in Chennai, working on Java, Spring Boot and React for the Singapore Airlines Offshore Delivery Centre.
+I'm doing a B.Eng in Computer Engineering with a Minor in Business at NTU, graduating in 2028. I was a software engineer intern at Tata Consultancy Services in Chennai, where I fixed 20+ defects in Java, Spring Boot and React across Singapore Airlines' customer facing systems.
 
-Most of what's on this page started as a question I couldn't stop thinking about: how does a database stay correct when machines crash, how does an exchange decide who trades first, how do you serve a hundred thousand requests a second on two cores. Building it myself is how I find out.
+Most of what's on this page started as a question I couldn't stop thinking about: how does a database stay correct when machines crash, how does an exchange match millions of orders a second, how do you serve a hundred thousand requests a second on two cores. Building it myself is how I find out.
 
 I'm an NTU-Google Career Certificate Scholar and an AWS AI & ML Scholar, and I'm always up for a chat about systems, markets, or fintech in Southeast Asia.
 
@@ -58,7 +58,3 @@ I'm an NTU-Google Career Certificate Scholar and an AWS AI & ML Scholar, and I'm
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 </p>
-
----
-
-<p align="center"><i>Looking for software engineering internships for 2027. If anything here catches your eye, say hi!</i></p>
