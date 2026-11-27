@@ -14,7 +14,7 @@
 
 ### A bit about me
 
-I'm doing a B.Eng in Computer Engineering with a Minor in Business at NTU, graduating in 2028. I was a software engineer intern at Tata Consultancy Services in Chennai, where I fixed 20+ defects in Java, Spring Boot and React across Singapore Airlines' customer facing systems.
+I'm doing a B.Eng in Computer Engineering with a Minor in Business at NTU, graduating in 2028. I was a software engineer intern at Tata Group, where I fixed 20+ defects in Java, Spring Boot and React across Singapore Airlines' customer facing systems.
 
 Most of what's on this page started as a question I couldn't stop thinking about: how does a database stay correct when machines crash, how does an exchange match millions of orders a second, how do you serve a hundred thousand requests a second on two cores. Building it myself is how I find out.
 
